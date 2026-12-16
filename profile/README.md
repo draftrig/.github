@@ -3,16 +3,17 @@
   <img alt="Draftrig" src="https://raw.githubusercontent.com/draftrig/.github/main/profile/logo.png" width="236">
 </picture>
 
-### Plan your setup before you buy it.
+### The CAD program you talk to.
 
-Draftrig is a 3D planner for any kind of tech, and it runs in your browser. Lay out a desk setup, a home cinema, a studio, a server rack or an electronics bench with real gear at its real size. It shows what fits, how much each socket is drawing and what the whole thing costs.
+Describe the part. Drafter draws it to size, dimensions it, models it in 3D and checks it, and every line stays yours to edit.
 
-For electronics it goes down to the circuit: wire an Arduino or an ESP32 on a breadboard, run a sketch, and watch the voltages and currents while it runs.
+- **Drawing:** lines, arcs, slots, hatches and blocks on layers, dimensions that re-measure when the geometry moves, and a command line.
+- **3D:** extrude, revolve, loft and sweep from the drawing; fillet, chamfer, shell, patterns and mirrors.
+- **Sheets:** top, front, side and isometric views with hidden edges and a title block, printed to PDF at scale.
+- **Files:** DXF and STEP in and out; STL, OBJ, SVG and PDF out.
 
+Draftrig also builds whole machines from real parts in the browser, with the power each part needs and what it all costs.
 
+**[draftrig.com](https://draftrig.com)** · [Watch the demo](https://draftrig.com/demo/) · [Report a bug or suggest an idea](https://github.com/draftrig/feedback/issues/new/choose)
 
-**[Open Draftrig](https://draftrig.com)** · [Report a bug or request a part](https://github.com/draftrig/feedback/issues/new/choose)
-
-<img alt="A ground floor of seven rooms laid out with 89 parts: a home cinema, a studio, an office with server racks, a kitchen, a gaming room, a workshop and a garage" src="https://raw.githubusercontent.com/draftrig/.github/main/profile/ground-floor.jpg" width="100%">
-
-<sub>The 3D models in this image are by their authors and used under CC BY 4.0. [See the credits](https://github.com/draftrig/.github/blob/main/profile/CREDITS.md).</sub>
+<img alt="Draftrig with a machined bearing block in 3D: the feature list beside the model, and Drafter's notes on the bore fit, the counterbores and the bolt heads" src="https://raw.githubusercontent.com/draftrig/.github/main/profile/draftrig.jpg" width="100%">
